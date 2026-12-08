@@ -4,6 +4,13 @@ Copyright (C) 2026 The Fool
 
 基于 ESP32-S3 + LVGL 9 的桌面电源控制终端：一块 320×172 横屏，触摸 + 编码器双操作，管理两路 SW3538 充电器（4 个口）、一路 MP4248 可调电源、INA226 输出采样、LM75A 测温与 PWM 风扇，并内置 Web 页面远程读写。
 
+本仓库源码经过AI二次修改，暂未完成实机验证，如需编译测试请慎重！！！！本代码增加了电压和电流曲线及加快了数据刷新率
+
+原项目地址：https://oshwhub.com/grweizzz/project_okdadsdh?jlc_vid=RAcLUVUDQgJbXgFXEwMMBQVSQFVdUwZUEVILU1FUQgMxVlNfQVdXUl1UQllXUjtWKAkaExQVTU5BCBcOAAkbBUoFGAxRDQlbHxQMSQEe
+原项目源码：https://github.com/yuzhe-TheFool/MDPS
+
+
+
 ## 功能
 
 - **三个界面**（底部导航切换）
